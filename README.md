@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/v3ron-react-native-devtools-mcp-badge.png)](https://mseep.ai/app/v3ron-react-native-devtools-mcp)
+
 # React Native DevTools MCP Server
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
